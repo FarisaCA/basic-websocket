@@ -1,0 +1,40 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+
+.idea/
+# === Virtual Environment ===
+venv/
+env/
+ENV/
+.venv/
+
+# === Django Stuff ===
+db.sqlite3
+*.log
+
+# Environment variables
+.env
+*.env
+
+# Static & Media (generated in production)
+staticfiles/
+media/
+
+# Django local settings (if you create custom local settings)
+settings_local.py
+
+# === IDE / Editor Folders ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
