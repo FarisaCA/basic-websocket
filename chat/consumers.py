@@ -23,4 +23,3 @@ class ChatConsumer(AsyncWebsocketConsumer):
         ))
     async def chat_message(self,event):
         data = event[messages]
-        await self.channel_layer.json.dumps(data)
